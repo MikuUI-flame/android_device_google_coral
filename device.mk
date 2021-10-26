@@ -392,8 +392,8 @@ PRODUCT_PACKAGES += \
     android.hardware.usb.gadget-service.coral
 
 PRODUCT_PACKAGES += \
-    android.hardware.health@2.1-impl-coral \
-    android.hardware.health@2.1-service
+    android.hardware.health-service.coral \
+    android.hardware.health-service.coral_recovery
 
 # Storage health HAL
 PRODUCT_PACKAGES += \
