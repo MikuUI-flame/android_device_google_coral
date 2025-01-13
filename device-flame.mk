@@ -37,6 +37,10 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PRODUCT_PROPERTIES += ro.com.google.ime.height_ratio=1.2
 
+# Partitions
+PRODUCT_PACKAGES += \
+    vendor_firmware_mnt_mountpoint
+
 # Settings overlay packages for regulatory_info
 PRODUCT_PACKAGES += \
     SettingsOverlayG020I \
