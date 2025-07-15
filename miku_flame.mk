@@ -4,18 +4,21 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common Miku UI stuff.
+$(call inherit-product, vendor/miku/build/product/miku_product.mk)
+
+# Maintaier
+MIKU_MASTER := xiaoleGun,Nanhumly
 
 # Inherit device configuration
 $(call inherit-product, device/google/coral/aosp_flame.mk)
 
-include device/google/coral/flame/device-lineage.mk
+include device/google/coral/flame/device-miku.mk
 
 # Device identifier. This must come after all inclusions
 PRODUCT_BRAND := google
 PRODUCT_MODEL := Pixel 4
-PRODUCT_NAME := lineage_flame
+PRODUCT_NAME := miku_flame
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2280
