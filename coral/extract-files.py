@@ -62,6 +62,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libcrypto_shim.so'),
     'vendor/lib64/libgooglecamerahal.so': blob_fixup()
         .add_needed('libmeminfo_shim.so'),
+    'system_ext/lib64/libsecureuisvc_jni.so': blob_fixup()
+        .add_needed('libgui_shim.so'),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {
