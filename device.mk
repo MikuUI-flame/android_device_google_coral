@@ -862,10 +862,11 @@ include hardware/google/pixel/common/pixel-common-device.mk
 include device/google/coral/vibrator/cs40l25/device.mk
 include hardware/google/pixel/pixelstats/device.mk
 include hardware/google/pixel/mm/device_legacy.mk
-include device/google/gs-common/thermal/thermal_hal/device.mk
-
-# gs-common
-include device/google/gs-common/misc_writer/misc_writer.mk
+# Thermal and misc writer
+PRODUCT_PACKAGES += \
+    android.hardware.thermal-service.pixel \
+    misc_writer \
+    thermal_symlinks
 
 # Citadel
 include hardware/google/pixel/citadel/citadel.mk
