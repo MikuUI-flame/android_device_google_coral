@@ -75,10 +75,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     sound_trigger.primary.msmnile
 
-# VNDK FWK detect
-PRODUCT_PACKAGES += \
-    libvndfwk_detect_jni.qti.vendor
-
 # Wi-Fi
 PRODUCT_PACKAGES += \
     libwifi-hal-ctrl:64
