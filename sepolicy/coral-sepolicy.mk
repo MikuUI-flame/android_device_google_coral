@@ -24,3 +24,6 @@ BOARD_VENDOR_SEPOLICY_DIRS += device/google/coral/sepolicy/vendor/google/misc_wr
 
 # thermal
 BOARD_VENDOR_SEPOLICY_DIRS += device/google/coral/sepolicy/vendor/google/thermal
+
+# ION
+include device/miku/sepolicy/libion/sepolicy.mk
