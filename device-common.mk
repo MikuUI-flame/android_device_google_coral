@@ -19,6 +19,9 @@ PRODUCT_PLATFORM := sm8150
 
 include device/google/coral/device.mk
 
+# Kernel
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
 # Set Vendor SPL to match platform
 VENDOR_SECURITY_PATCH = 2022-10-05
 
