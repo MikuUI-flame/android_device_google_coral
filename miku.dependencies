@@ -1,0 +1,20 @@
+[
+    {
+        "repository": "MikuUI-flame/android_kernel_google_msm-4.14",
+        "target_path": "kernel/google/msm-4.14",
+        "branch": "Cinderella",
+        "remote": "github"
+    },
+    {
+        "repository": "MikuUI-flame/android_vendor_google_flame",
+        "target_path": "vendor/google/flame",
+        "branch": "Cinderella",
+        "remote": "github"
+    },
+    {
+        "repository": "android_packages_apps_ElmyraService",
+        "target_path": "packages/apps/ElmyraService",
+        "branch": "lineage-24.0",
+        "remote": "lineage"
+    }
+]

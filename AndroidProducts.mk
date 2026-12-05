@@ -29,7 +29,7 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/miku_flame.mk
 
 COMMON_LUNCH_CHOICES := \
-    aosp_coral-trunk_staging-userdebug \
-    aosp_flame-trunk_staging-userdebug \
-    miku_coral-trunk_staging-userdebug \
-    miku_flame-trunk_staging-userdebug
+    aosp_coral-cp2a-userdebug \
+    aosp_flame-cp2a-userdebug \
+    miku_coral-cp2a-userdebug \
+    miku_flame-cp2a-userdebug
