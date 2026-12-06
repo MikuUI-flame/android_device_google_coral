@@ -71,6 +71,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/android.hardware.keymaster@4.1-impl.nos.so',
     ): blob_fixup()
         .add_needed('libcrypto_shim.so'),
+    'vendor/bin/hw/android.hardware.camera.provider@2.7-service-google': blob_fixup()
+        .add_needed('libcamera_thermal_shim.so'),
     'vendor/lib64/libgooglecamerahal.so': blob_fixup()
         .add_needed('libmeminfo_shim.so'),
     (

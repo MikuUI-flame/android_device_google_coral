@@ -419,7 +419,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.vendor.ims.mm_minqp=1
 
 PRODUCT_PACKAGES += \
-    android.hardware.camera.provider@2.7-service-google
+    android.hardware.camera.provider@2.7-service-google \
+    libcamera_thermal_shim
 
 # Google Camera HAL test libraries in debug builds
 ifneq (,$(filter eng, $(TARGET_BUILD_VARIANT)))

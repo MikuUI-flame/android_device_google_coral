@@ -1,0 +1,21 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libcamera_thermal_shim",
+    srcs: ["libcamera_thermal_shim.cpp"],
+    static_libs: ["libthermalutils"],
+    shared_libs: [
+        "android.hardware.thermal-V1-ndk",
+        "android.hardware.thermal@1.0",
+        "android.hardware.thermal@2.0",
+        "libbinder_ndk",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+    ],
+    vendor: true,
+}
