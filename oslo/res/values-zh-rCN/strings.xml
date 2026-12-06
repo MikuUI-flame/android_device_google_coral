@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (C) 2026 Miku UI
+  ~ SPDX-License-Identifier: Apache-2.0
+  -->
+<resources>
+    <string name="app_name">隔空手势服务</string>
+
+    <!-- Entry points in Settings -->
+    <string name="settings_entry_title">隔空手势</string>
+    <string name="settings_entry_summary_on">已开启 / 会检测手机周围的动作</string>
+    <string name="settings_entry_summary_off">已关闭</string>
+    <string name="settings_search_keywords">隔空手势, 雷达, Soli, Oslo, Motion Sense, 切歌, 静音, 伸手亮屏</string>
+
+    <!-- Master switch & footer -->
+    <string name="setting_enabled_title">启用隔空手势</string>
+    <string name="setting_enabled_summary">利用屏幕上方的 Soli 毫米波雷达无需触碰即可识别手势，开启飞行模式时会自动暂停以节省电量。</string>
+
+    <!-- Media gestures -->
+    <string name="category_media_title">媒体控制</string>
+    <string name="setting_skip_songs_title">隔空切歌</string>
+    <string name="setting_skip_songs_summary">在屏幕上方左右挥手切换上一首或下一首曲目</string>
+    <string name="setting_tap_media_title">隔空暂停 / 播放</string>
+    <string name="setting_tap_media_summary">在屏幕上方隔空轻点即可暂停或继续播放音乐</string>
+    <string name="setting_reverse_skip_title">反转切歌方向</string>
+    <string name="setting_reverse_skip_summary">默认从右向左挥手切换下一首，开启后对调左右方向</string>
+    <string name="setting_allow_screen_off_title">息屏时允许媒体手势</string>
+    <string name="setting_allow_screen_off_summary">屏幕关闭时仍可使用挥手切歌与隔空暂停</string>
+
+    <!-- Calls & Alarms -->
+    <string name="category_calls_alarms_title">来电、闹钟与计时器</string>
+    <string name="setting_silence_gestures_title">挥手静音 / 延后</string>
+    <string name="setting_silence_gestures_summary">在手机上方挥手即可将来电静音、延后闹钟或关闭计时器</string>
+    <string name="setting_attenuate_volume_title">伸手靠近自动降低音量</string>
+    <string name="setting_attenuate_volume_summary">来电或闹钟响铃时伸手拿手机自动降低铃声音量</string>
+
+    <!-- Display & wake -->
+    <string name="category_display_title">屏幕唤醒与在场感知</string>
+    <string name="setting_reach_wake_title">伸手唤醒屏幕</string>
+    <string name="setting_reach_wake_summary">息屏时伸手靠近手机即可点亮屏幕查看通知或触发人脸解锁</string>
+    <string name="setting_presence_wake_title">靠近感知亮屏</string>
+    <string name="setting_presence_wake_summary">离开手机后再次靠近时自动点亮屏幕</string>
+
+    <!-- Feedback & Tuning -->
+    <string name="category_feedback_title">光晕反馈与灵敏度</string>
+    <string name="setting_glow_feedback_title">顶部边缘光晕反馈</string>
+    <string name="setting_glow_feedback_summary">识别到隔空手势时在屏幕顶部边框呈现轻量光晕动画</string>
+    <string name="setting_glow_ambient_title">就绪微光提示</string>
+    <string name="setting_glow_ambient_summary">当媒体或来电可响应手势时，在顶部边缘显示柔和提示微光</string>
+    <string name="setting_preview_glow_title">预览顶部光晕效果</string>
+    <string name="setting_preview_glow_summary">点击立即在顶部边缘播放一次光晕动画</string>
+    <string name="setting_haptic_feedback_title">振动反馈</string>
+    <string name="setting_haptic_feedback_summary">成功触发隔空手势时提供轻微振动提示</string>
+    <string name="setting_sensitivity_title">雷达灵敏度</string>
+    <string name="setting_pause_battery_saver_title">省电模式下暂停</string>
+    <string name="setting_pause_battery_saver_summary">开启系统省电模式时自动关闭雷达手势</string>
+
+    <string-array name="sensitivity_names">
+        <item>标准（推荐，低误触）</item>
+        <item>较灵敏</item>
+        <item>高（最灵敏）</item>
+    </string-array>
+</resources>

@@ -1,0 +1,38 @@
+//
+// Copyright (C) 2026 Miku UI
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "OsloService",
+    srcs: ["src/**/*.java", "src/**/*.kt", "src/**/*.proto"],
+    resource_dirs: ["res"],
+    platform_apis: true,
+    system_ext_specific: true,
+    certificate: "platform",
+    privileged: true,
+    required: ["privapp_whitelist_io.miku.oslo"],
+    static_libs: [
+        "kotlin-stdlib",
+        "androidx.preference_preference",
+        "SettingsLib",
+    ],
+    defaults: [
+        "SettingsLibDefaults",
+    ],
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+    },
+    proto: {
+        type: "nano",
+    },
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_io.miku.oslo",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "privapp_whitelist_io.miku.oslo.xml",
+    filename_from_src: true,
+}

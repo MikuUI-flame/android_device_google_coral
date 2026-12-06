@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Service Motion Sense</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">Activé / Détecte les mouvements autour du téléphone</string>
+    <string name="settings_entry_summary_off">Désactivé</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, geste aérien, passer morceau, silence, radar, approche</string>
+    <string name="setting_enabled_title">Utiliser Motion Sense</string>
+    <string name="setting_enabled_summary">Utilise le capteur radar Soli au-dessus de l’écran pour détecter vos gestes sans toucher le téléphone. Se met en pause en mode Avion.</string>
+    <string name="category_media_title">Commandes multimédias</string>
+    <string name="setting_skip_songs_title">Passer des morceaux</string>
+    <string name="setting_skip_songs_summary">Passez la main de gauche à droite au-dessus de l’écran pour changer de piste</string>
+    <string name="setting_tap_media_title">Mettre en pause et reprendre</string>
+    <string name="setting_tap_media_summary">Effectuez un geste de pression dans l’air au-dessus de l’écran pour contrôler la lecture</string>
+    <string name="setting_reverse_skip_title">Inverser le sens de balayage</string>
+    <string name="setting_reverse_skip_summary">Par défaut : balayez de droite à gauche pour la piste suivante. Activez pour inverser.</string>
+    <string name="setting_allow_screen_off_title">Contrôler les médias écran éteint</string>
+    <string name="setting_allow_screen_off_summary">Changer de piste ou mettre en pause même lorsque l’écran est éteint</string>
+    <string name="category_calls_alarms_title">Appels, alarmes et minuteurs</string>
+    <string name="setting_silence_gestures_title">Passer la main pour couper le son</string>
+    <string name="setting_silence_gestures_summary">Passez la main devant l’écran pour couper la sonnerie, reporter une alarme ou arrêter un minuteur</string>
+    <string name="setting_attenuate_volume_title">Baisser le volume à l’approche</string>
+    <string name="setting_attenuate_volume_summary">Réduire le volume de la sonnerie ou de l’alarme lorsque vous approchez la main</string>
+    <string name="category_display_title">Écran et présence</string>
+    <string name="setting_reach_wake_title">Approcher la main pour consulter</string>
+    <string name="setting_reach_wake_summary">Allumer l’écran lorsque vous tendez la main pour voir les notifications ou activer la reconnaissance faciale</string>
+    <string name="setting_presence_wake_title">Allumer l’écran à proximité</string>
+    <string name="setting_presence_wake_summary">Allumer l’écran une fois lorsque vous revenez après vous être éloigné</string>
+    <string name="category_feedback_title">Retour visuel et réglages</string>
+    <string name="setting_glow_feedback_title">Halo lumineux en haut de l’écran</string>
+    <string name="setting_glow_feedback_summary">Afficher une lueur animée légère en haut de l’écran lors de la détection d’un geste</string>
+    <string name="setting_glow_ambient_title">Indicateur de disponibilité</string>
+    <string name="setting_glow_ambient_summary">Afficher une lueur discrète en haut lorsque les gestes radar sont prêts</string>
+    <string name="setting_preview_glow_title">Aperçu du halo lumineux</string>
+    <string name="setting_preview_glow_summary">Déclencher l’animation lumineuse en haut de l’écran maintenant</string>
+    <string name="setting_haptic_feedback_title">Retour haptique</string>
+    <string name="setting_haptic_feedback_summary">Émettre une légère vibration lorsqu’un geste aérien est reconnu</string>
+    <string name="setting_sensitivity_title">Sensibilité du radar</string>
+    <string name="setting_pause_battery_saver_title">Mettre en pause en économiseur</string>
+    <string name="setting_pause_battery_saver_summary">Désactiver les gestes radar Soli lorsque l’économiseur de batterie est actif</string>
+    <string-array name="sensitivity_names">
+        <item>Standard (recommandée)</item>
+        <item>Sensible</item>
+        <item>Élevée (très réactive)</item>
+    </string-array>
+</resources>

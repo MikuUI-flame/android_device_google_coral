@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (C) 2026 Miku UI
+  ~ SPDX-License-Identifier: Apache-2.0
+  -->
+<resources>
+    <bool name="default_enabled" translatable="false">true</bool>
+    <bool name="default_skip_songs" translatable="false">true</bool>
+    <bool name="default_tap_media" translatable="false">false</bool>
+    <bool name="default_reverse_skip" translatable="false">false</bool>
+    <bool name="default_allow_screen_off" translatable="false">true</bool>
+    <bool name="default_silence_gestures" translatable="false">true</bool>
+    <bool name="default_attenuate_volume" translatable="false">true</bool>
+    <bool name="default_reach_wake" translatable="false">true</bool>
+    <bool name="default_presence_wake" translatable="false">false</bool>
+    <bool name="default_glow_feedback" translatable="false">true</bool>
+    <bool name="default_glow_ambient" translatable="false">false</bool>
+    <bool name="default_haptic_feedback" translatable="false">true</bool>
+    <bool name="default_pause_battery_saver" translatable="false">true</bool>
+    <string name="default_sensitivity" translatable="false">1</string>
+</resources>

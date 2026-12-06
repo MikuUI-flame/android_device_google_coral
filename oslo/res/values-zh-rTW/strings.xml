@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Motion Sense 服務</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">已開啟 / 會偵測手機周圍的動作</string>
+    <string name="settings_entry_summary_off">關閉</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, 隔空手勢, 切換歌曲, 靜音, 雷達, 伸手喚醒</string>
+    <string name="setting_enabled_title">使用 Motion Sense</string>
+    <string name="setting_enabled_summary">使用螢幕上方的 Soli 雷達感應器，無需觸碰手機即可偵測手勢。開啟飛航模式時會自動暫停。</string>
+    <string name="category_media_title">媒體控制</string>
+    <string name="setting_skip_songs_title">切換歌曲</string>
+    <string name="setting_skip_songs_summary">在螢幕上方左右揮手以切換上一首或下一首曲目</string>
+    <string name="setting_tap_media_title">暫停及繼續播放音樂</string>
+    <string name="setting_tap_media_summary">在螢幕上方隔空輕點即可暫停或繼續播放</string>
+    <string name="setting_reverse_skip_title">反轉揮手方向</string>
+    <string name="setting_reverse_skip_summary">預設由右向左揮手切換下一首，開啟後對調左右方向</string>
+    <string name="setting_allow_screen_off_title">螢幕關閉時控制媒體</string>
+    <string name="setting_allow_screen_off_summary">即使螢幕處於關閉狀態，仍可切換曲目或暫停播放</string>
+    <string name="category_calls_alarms_title">通話、鬧鐘與計時器</string>
+    <string name="setting_silence_gestures_title">揮手靜音或關閉提醒</string>
+    <string name="setting_silence_gestures_summary">在螢幕上方揮手即可將來電靜音、延後鬧鐘或停止計時器</string>
+    <string name="setting_attenuate_volume_title">伸手靠近時降低音量</string>
+    <string name="setting_attenuate_volume_summary">在來電或鬧鐘響起時伸手拿起手機，系統會自動降低鈴聲音量</string>
+    <string name="category_display_title">螢幕與感應喚醒</string>
+    <string name="setting_reach_wake_title">伸手檢查手機</string>
+    <string name="setting_reach_wake_summary">伸手靠近手機時自動喚醒螢幕，方便查看通知或觸發臉部解鎖</string>
+    <string name="setting_presence_wake_title">有人靠近時開啟螢幕</string>
+    <string name="setting_presence_wake_summary">離開手機後再次接近時自動喚醒螢幕</string>
+    <string name="category_feedback_title">回饋與靈敏度調整</string>
+    <string name="setting_glow_feedback_title">頂部邊緣光暈回饋</string>
+    <string name="setting_glow_feedback_summary">觸發手勢時在螢幕頂端邊框顯示輕量光暈動畫</string>
+    <string name="setting_glow_ambient_title">就緒微光指示線</string>
+    <string name="setting_glow_ambient_summary">當雷達手勢可控制媒體或來電時，於頂部邊緣顯示柔和的就緒微光</string>
+    <string name="setting_preview_glow_title">預覽頂部光暈效果</string>
+    <string name="setting_preview_glow_summary">立即在頂端邊框播放一次光暈動畫</string>
+    <string name="setting_haptic_feedback_title">震動回饋</string>
+    <string name="setting_haptic_feedback_summary">辨識到隔空手勢時提供細微震動提示</string>
+    <string name="setting_sensitivity_title">雷達靈敏度</string>
+    <string name="setting_pause_battery_saver_title">省電模式下暫停</string>
+    <string name="setting_pause_battery_saver_summary">開啟省電模式時停用 Soli 雷達手勢</string>
+    <string-array name="sensitivity_names">
+        <item>標準（建議，低誤觸）</item>
+        <item>較靈敏</item>
+        <item>高（最靈敏）</item>
+    </string-array>
+</resources>

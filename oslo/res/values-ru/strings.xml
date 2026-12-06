@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Служба Motion Sense</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">Вкл. / Отслеживает движения рядом с телефоном</string>
+    <string name="settings_entry_summary_off">Выкл.</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, жесты в воздухе, переключить трек, без звука, радар, приближение</string>
+    <string name="setting_enabled_title">Использовать Motion Sense</string>
+    <string name="setting_enabled_summary">Использует радар Soli над экраном для распознавания жестов без касания телефона. Автоматически отключается в режиме полёта.</string>
+    <string name="category_media_title">Управление мультимедиа</string>
+    <string name="setting_skip_songs_title">Переключение треков</string>
+    <string name="setting_skip_songs_summary">Проведите рукой влево или вправо над экраном для смены композиции</string>
+    <string name="setting_tap_media_title">Пауза и воспроизведение</string>
+    <string name="setting_tap_media_summary">Сделайте касание в воздухе над экраном, чтобы поставить на паузу или возобновить воспроизведение</string>
+    <string name="setting_reverse_skip_title">Обратное направление жеста</string>
+    <string name="setting_reverse_skip_summary">По умолчанию: взмах справа налево для следующего трека. Включите, чтобы поменять направления.</string>
+    <string name="setting_allow_screen_off_title">Управлять при выключенном экране</string>
+    <string name="setting_allow_screen_off_summary">Переключать треки или ставить паузу, даже когда дисплей погашен</string>
+    <string name="category_calls_alarms_title">Вызовы, будильники и таймеры</string>
+    <string name="setting_silence_gestures_title">Отключать звук взмахом руки</string>
+    <string name="setting_silence_gestures_summary">Проведите рукой над экраном, чтобы заглушить звонок, отложить будильник или остановить таймер</string>
+    <string name="setting_attenuate_volume_title">Уменьшать громкость при приближении руки</string>
+    <string name="setting_attenuate_volume_summary">Снижать громкость вызова или будильника, когда вы тянетесь к телефону</string>
+    <string name="category_display_title">Экран и присутствие</string>
+    <string name="setting_reach_wake_title">Включать экран при приближении руки</string>
+    <string name="setting_reach_wake_summary">Пробуждать экран, когда вы тянетесь к телефону, чтобы просмотреть уведомления или сработал фейсконтроль</string>
+    <string name="setting_presence_wake_title">Пробуждение при присутствии рядом</string>
+    <string name="setting_presence_wake_summary">Включать экран один раз при возвращении после того, как вы отошли</string>
+    <string name="category_feedback_title">Отклик и чувствительность</string>
+    <string name="setting_glow_feedback_title">Подсветка верхней грани</string>
+    <string name="setting_glow_feedback_summary">Показывать лёгкое анимированное свечение у верхней рамки при распознавании жестов</string>
+    <string name="setting_glow_ambient_title">Индикатор готовности</string>
+    <string name="setting_glow_ambient_summary">Показывать мягкое свечение сверху, когда жесты готовы для медиа или звонков</string>
+    <string name="setting_preview_glow_title">Проверить подсветку верхней грани</string>
+    <string name="setting_preview_glow_summary">Воспроизвести анимацию свечения у верхней грани прямо сейчас</string>
+    <string name="setting_haptic_feedback_title">Виброотклик</string>
+    <string name="setting_haptic_feedback_summary">Лёгкая вибрация при успешном распознавании жеста в воздухе</string>
+    <string name="setting_sensitivity_title">Чувствительность радара</string>
+    <string name="setting_pause_battery_saver_title">Приостанавливать в режиме экономии заряда</string>
+    <string name="setting_pause_battery_saver_summary">Отключать жесты радара Soli при включённой экономии заряда</string>
+    <string-array name="sensitivity_names">
+        <item>Стандартная (рекомендуется)</item>
+        <item>Повышенная</item>
+        <item>Высокая (максимальная)</item>
+    </string-array>
+</resources>

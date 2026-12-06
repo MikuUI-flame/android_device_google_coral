@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (C) 2026 Miku UI
+  ~ SPDX-License-Identifier: Apache-2.0
+  -->
+<resources>
+    <string name="app_name">Motion Sense Service</string>
+
+    <!-- Preference keys -->
+    <string name="pref_key_enabled" translatable="false">enabled</string>
+    <string name="pref_key_skip_songs" translatable="false">skip_songs</string>
+    <string name="pref_key_tap_media" translatable="false">tap_media</string>
+    <string name="pref_key_reverse_skip" translatable="false">reverse_skip</string>
+    <string name="pref_key_allow_screen_off" translatable="false">allow_screen_off</string>
+    <string name="pref_key_silence_gestures" translatable="false">silence_gestures</string>
+    <string name="pref_key_attenuate_volume" translatable="false">attenuate_volume</string>
+    <string name="pref_key_reach_wake" translatable="false">reach_wake</string>
+    <string name="pref_key_presence_wake" translatable="false">presence_wake</string>
+    <string name="pref_key_glow_feedback" translatable="false">glow_feedback</string>
+    <string name="pref_key_glow_ambient" translatable="false">glow_ambient</string>
+    <string name="pref_key_preview_glow" translatable="false">preview_glow</string>
+    <string name="pref_key_haptic_feedback" translatable="false">haptic_feedback</string>
+    <string name="pref_key_sensitivity" translatable="false">sensitivity</string>
+    <string name="pref_key_pause_battery_saver" translatable="false">pause_battery_saver</string>
+    <string name="pref_key_footer" translatable="false">footer</string>
+
+    <!-- Entry points in Settings -->
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">On / Detects movement around phone</string>
+    <string name="settings_entry_summary_off">Off</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, air gesture, skip song, silence, radar, reach</string>
+
+    <!-- Master switch & footer -->
+    <string name="setting_enabled_title">Use Motion Sense</string>
+    <string name="setting_enabled_summary">Uses the Soli radar sensor above the screen to detect hand gestures without touching your phone. Pauses automatically in Airplane mode.</string>
+
+    <!-- Media gestures -->
+    <string name="category_media_title">Media controls</string>
+    <string name="setting_skip_songs_title">Skip songs</string>
+    <string name="setting_skip_songs_summary">Swipe your hand left or right above the screen to skip tracks</string>
+    <string name="setting_tap_media_title">Pause &amp; resume music</string>
+    <string name="setting_tap_media_summary">Tap in the air above the screen to pause or resume playback</string>
+    <string name="setting_reverse_skip_title">Reverse swipe direction</string>
+    <string name="setting_reverse_skip_summary">Default: swipe right to left for next song. Turn on to swap directions.</string>
+    <string name="setting_allow_screen_off_title">Control media with screen off</string>
+    <string name="setting_allow_screen_off_summary">Skip or pause playback even when the display is off</string>
+
+    <!-- Calls & Alarms -->
+    <string name="category_calls_alarms_title">Calls, alarms &amp; timers</string>
+    <string name="setting_silence_gestures_title">Wave to silence interruptions</string>
+    <string name="setting_silence_gestures_summary">Wave across the screen to silence incoming calls, snooze alarms, or dismiss timers</string>
+    <string name="setting_attenuate_volume_title">Lower volume on reach</string>
+    <string name="setting_attenuate_volume_summary">Quiet ringer or alarm volume when reaching for your phone</string>
+
+    <!-- Display & wake -->
+    <string name="category_display_title">Screen &amp; presence</string>
+    <string name="setting_reach_wake_title">Reach to check phone</string>
+    <string name="setting_reach_wake_summary">Wake the screen when you reach toward your phone to view notifications or trigger Face Unlock</string>
+    <string name="setting_presence_wake_title">Screen on when nearby</string>
+    <string name="setting_presence_wake_summary">Wake the screen once when you return after stepping away</string>
+
+    <!-- Feedback & Tuning -->
+    <string name="category_feedback_title">Feedback &amp; tuning</string>
+    <string name="setting_glow_feedback_title">Top-edge glow feedback</string>
+    <string name="setting_glow_feedback_summary">Show a lightweight animated glow at the top bezel when gestures trigger</string>
+    <string name="setting_glow_ambient_title">Ready indicator hairline</string>
+    <string name="setting_glow_ambient_summary">Show a subtle top-edge glow when radar gestures are ready for media or calls</string>
+    <string name="setting_preview_glow_title">Preview top-edge glow</string>
+    <string name="setting_preview_glow_summary">Trigger the top bezel glow animation right now</string>
+    <string name="setting_haptic_feedback_title">Vibration feedback</string>
+    <string name="setting_haptic_feedback_summary">Vibrate subtly when an air gesture is recognized</string>
+    <string name="setting_sensitivity_title">Radar sensitivity</string>
+    <string name="setting_pause_battery_saver_title">Pause in Battery Saver</string>
+    <string name="setting_pause_battery_saver_summary">Disable Soli radar gestures while Battery Saver is enabled</string>
+
+    <string-array name="sensitivity_names">
+        <item>Standard (recommended)</item>
+        <item>Responsive</item>
+        <item>High (most sensitive)</item>
+    </string-array>
+    <string-array name="sensitivity_values" translatable="false">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Servicio Motion Sense</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">Activado / Detecta movimiento alrededor del teléfono</string>
+    <string name="settings_entry_summary_off">Desactivado</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, gesto en el aire, saltar canción, silenciar, radar, alcanzar</string>
+    <string name="setting_enabled_title">Usar Motion Sense</string>
+    <string name="setting_enabled_summary">Usa el sensor de radar Soli situado sobre la pantalla para detectar gestos sin tocar el teléfono. Se pausa automáticamente en modo Avión.</string>
+    <string name="category_media_title">Controles multimedia</string>
+    <string name="setting_skip_songs_title">Saltar canciones</string>
+    <string name="setting_skip_songs_summary">Mueve la mano hacia la izquierda o derecha sobre la pantalla para cambiar de pista</string>
+    <string name="setting_tap_media_title">Pausar y reanudar música</string>
+    <string name="setting_tap_media_summary">Toca en el aire sobre la pantalla para pausar o reanudar la reproducción</string>
+    <string name="setting_reverse_skip_title">Invertir dirección del gesto</string>
+    <string name="setting_reverse_skip_summary">Predeterminado: desliza de derecha a izquierda para la pista siguiente. Activa para invertir.</string>
+    <string name="setting_allow_screen_off_title">Controlar medios con la pantalla apagada</string>
+    <string name="setting_allow_screen_off_summary">Salta o pausa la reproducción incluso con la pantalla apagada</string>
+    <string name="category_calls_alarms_title">Llamadas, alarmas y temporizadores</string>
+    <string name="setting_silence_gestures_title">Pasar la mano para silenciar</string>
+    <string name="setting_silence_gestures_summary">Pasa la mano sobre la pantalla para silenciar llamadas entrantes, posponer alarmas o detener temporizadores</string>
+    <string name="setting_attenuate_volume_title">Bajar volumen al acercarte</string>
+    <string name="setting_attenuate_volume_summary">Reduce el volumen del tono o alarma al acercar la mano al teléfono</string>
+    <string name="category_display_title">Pantalla y presencia</string>
+    <string name="setting_reach_wake_title">Acercar la mano para ver el teléfono</string>
+    <string name="setting_reach_wake_summary">Enciende la pantalla al acercar la mano para ver notificaciones o activar el desbloqueo facial</string>
+    <string name="setting_presence_wake_title">Encender pantalla al estar cerca</string>
+    <string name="setting_presence_wake_summary">Enciende la pantalla una vez cuando vuelvas tras haberte alejado</string>
+    <string name="category_feedback_title">Respuesta y ajuste</string>
+    <string name="setting_glow_feedback_title">Brillo en el borde superior</string>
+    <string name="setting_glow_feedback_summary">Muestra un brillo animado ligero en el marco superior cuando se detectan gestos</string>
+    <string name="setting_glow_ambient_title">Línea indicadora de estado listo</string>
+    <string name="setting_glow_ambient_summary">Muestra un brillo sutil arriba cuando los gestos están listos para medios o llamadas</string>
+    <string name="setting_preview_glow_title">Vista previa del brillo superior</string>
+    <string name="setting_preview_glow_summary">Reproducir ahora la animación del brillo en el borde superior</string>
+    <string name="setting_haptic_feedback_title">Respuesta háptica</string>
+    <string name="setting_haptic_feedback_summary">Vibrar suavemente al reconocer un gesto en el aire</string>
+    <string name="setting_sensitivity_title">Sensibilidad del radar</string>
+    <string name="setting_pause_battery_saver_title">Pausar en Ahorro de batería</string>
+    <string name="setting_pause_battery_saver_summary">Desactiva los gestos de radar Soli mientras el Ahorro de batería está activo</string>
+    <string-array name="sensitivity_names">
+        <item>Estándar (recomendada)</item>
+        <item>Sensible</item>
+        <item>Alta (máxima sensibilidad)</item>
+    </string-array>
+</resources>

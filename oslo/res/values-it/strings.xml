@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Servizio Motion Sense</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">Attivo / Rileva movimenti intorno al telefono</string>
+    <string name="settings_entry_summary_off">Disattivato</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, gesti aerei, salta brano, silenzia, radar, avvicinamento</string>
+    <string name="setting_enabled_title">Usa Motion Sense</string>
+    <string name="setting_enabled_summary">Usa il sensore radar Soli sopra lo schermo per rilevare i gesti della mano senza toccare il telefono. Si mette in pausa in modalità Aereo.</string>
+    <string name="category_media_title">Controlli multimediali</string>
+    <string name="setting_skip_songs_title">Salta brani</string>
+    <string name="setting_skip_songs_summary">Passa la mano a destra o a sinistra sopra lo schermo per cambiare traccia</string>
+    <string name="setting_tap_media_title">Metti in pausa e riprendi musica</string>
+    <string name="setting_tap_media_summary">Tocca a mezz’aria sopra lo schermo per mettere in pausa o riprendere la riproduzione</string>
+    <string name="setting_reverse_skip_title">Inverti direzione scorrimento</string>
+    <string name="setting_reverse_skip_summary">Predefinito: scorri da destra a sinistra per il brano successivo. Attiva per invertire.</string>
+    <string name="setting_allow_screen_off_title">Controlla i media a schermo spento</string>
+    <string name="setting_allow_screen_off_summary">Salta o metti in pausa la riproduzione anche con lo schermo spento</string>
+    <string name="category_calls_alarms_title">Chiamate, sveglie e timer</string>
+    <string name="setting_silence_gestures_title">Passa la mano per silenziare</string>
+    <string name="setting_silence_gestures_summary">Passa la mano sopra lo schermo per silenziare chiamate, posticipare sveglie o interrompere timer</string>
+    <string name="setting_attenuate_volume_title">Abbassa volume quando ti avvicini</string>
+    <string name="setting_attenuate_volume_summary">Riduce il volume di suoneria o sveglia quando allunghi la mano verso il telefono</string>
+    <string name="category_display_title">Schermo e presenza</string>
+    <string name="setting_reach_wake_title">Avvicina la mano per controllare</string>
+    <string name="setting_reach_wake_summary">Attiva lo schermo quando avvicini la mano per vedere le notifiche o usare lo sblocco con il volto</string>
+    <string name="setting_presence_wake_title">Schermo attivo nelle vicinanze</string>
+    <string name="setting_presence_wake_summary">Riattiva lo schermo una volta quando torni dopo esserti allontanato</string>
+    <string name="category_feedback_title">Feedback e regolazioni</string>
+    <string name="setting_glow_feedback_title">Bagliore sul bordo superiore</string>
+    <string name="setting_glow_feedback_summary">Mostra una leggera animazione luminosa lungo il bordo superiore quando attivi un gesto</string>
+    <string name="setting_glow_ambient_title">Linea luminosa di stato pronto</string>
+    <string name="setting_glow_ambient_summary">Mostra un bagliore discreto in alto quando i gesti radar sono pronti per media o chiamate</string>
+    <string name="setting_preview_glow_title">Anteprima bagliore superiore</string>
+    <string name="setting_preview_glow_summary">Riproduci subito l’animazione luminosa sul bordo superiore</string>
+    <string name="setting_haptic_feedback_title">Feedback aptico</string>
+    <string name="setting_haptic_feedback_summary">Vibra leggermente quando viene riconosciuto un gesto aereo</string>
+    <string name="setting_sensitivity_title">Sensibilità del radar</string>
+    <string name="setting_pause_battery_saver_title">Metti in pausa con Risparmio energetico</string>
+    <string name="setting_pause_battery_saver_summary">Disattiva i gesti radar Soli mentre il Risparmio energetico è attivo</string>
+    <string-array name="sensitivity_names">
+        <item>Standard (consigliata)</item>
+        <item>Sensibile</item>
+        <item>Alta (massima reattività)</item>
+    </string-array>
+</resources>

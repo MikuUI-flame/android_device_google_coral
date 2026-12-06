@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (C) 2026 Miku UI
+  ~ SPDX-License-Identifier: Apache-2.0
+  -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="@string/pref_key_enabled"
+        android:title="@string/setting_enabled_title"
+        android:defaultValue="@bool/default_enabled" />
+
+    <PreferenceCategory
+        android:title="@string/category_media_title"
+        android:dependency="@string/pref_key_enabled">
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_skip_songs"
+            android:title="@string/setting_skip_songs_title"
+            android:summary="@string/setting_skip_songs_summary"
+            android:defaultValue="@bool/default_skip_songs"
+            android:dependency="@string/pref_key_enabled" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_tap_media"
+            android:title="@string/setting_tap_media_title"
+            android:summary="@string/setting_tap_media_summary"
+            android:defaultValue="@bool/default_tap_media"
+            android:dependency="@string/pref_key_enabled" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_reverse_skip"
+            android:title="@string/setting_reverse_skip_title"
+            android:summary="@string/setting_reverse_skip_summary"
+            android:defaultValue="@bool/default_reverse_skip" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_allow_screen_off"
+            android:title="@string/setting_allow_screen_off_title"
+            android:summary="@string/setting_allow_screen_off_summary"
+            android:defaultValue="@bool/default_allow_screen_off" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/category_calls_alarms_title"
+        android:dependency="@string/pref_key_enabled">
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_silence_gestures"
+            android:title="@string/setting_silence_gestures_title"
+            android:summary="@string/setting_silence_gestures_summary"
+            android:defaultValue="@bool/default_silence_gestures"
+            android:dependency="@string/pref_key_enabled" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_attenuate_volume"
+            android:title="@string/setting_attenuate_volume_title"
+            android:summary="@string/setting_attenuate_volume_summary"
+            android:defaultValue="@bool/default_attenuate_volume"
+            android:dependency="@string/pref_key_enabled" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/category_display_title"
+        android:dependency="@string/pref_key_enabled">
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_reach_wake"
+            android:title="@string/setting_reach_wake_title"
+            android:summary="@string/setting_reach_wake_summary"
+            android:defaultValue="@bool/default_reach_wake"
+            android:dependency="@string/pref_key_enabled" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_presence_wake"
+            android:title="@string/setting_presence_wake_title"
+            android:summary="@string/setting_presence_wake_summary"
+            android:defaultValue="@bool/default_presence_wake"
+            android:dependency="@string/pref_key_enabled" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/category_feedback_title"
+        android:dependency="@string/pref_key_enabled">
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_glow_feedback"
+            android:title="@string/setting_glow_feedback_title"
+            android:summary="@string/setting_glow_feedback_summary"
+            android:defaultValue="@bool/default_glow_feedback"
+            android:dependency="@string/pref_key_enabled" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_glow_ambient"
+            android:title="@string/setting_glow_ambient_title"
+            android:summary="@string/setting_glow_ambient_summary"
+            android:defaultValue="@bool/default_glow_ambient" />
+
+        <Preference
+            android:key="@string/pref_key_preview_glow"
+            android:title="@string/setting_preview_glow_title"
+            android:summary="@string/setting_preview_glow_summary"
+            android:dependency="@string/pref_key_enabled" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_haptic_feedback"
+            android:title="@string/setting_haptic_feedback_title"
+            android:summary="@string/setting_haptic_feedback_summary"
+            android:defaultValue="@bool/default_haptic_feedback"
+            android:dependency="@string/pref_key_enabled" />
+
+        <ListPreference
+            android:key="@string/pref_key_sensitivity"
+            android:title="@string/setting_sensitivity_title"
+            android:entries="@array/sensitivity_names"
+            android:entryValues="@array/sensitivity_values"
+            android:defaultValue="@string/default_sensitivity"
+            android:dependency="@string/pref_key_enabled" />
+
+        <SwitchPreferenceCompat
+            android:key="@string/pref_key_pause_battery_saver"
+            android:title="@string/setting_pause_battery_saver_title"
+            android:summary="@string/setting_pause_battery_saver_summary"
+            android:defaultValue="@bool/default_pause_battery_saver"
+            android:dependency="@string/pref_key_enabled" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="@string/pref_key_footer"
+        android:title="@string/setting_enabled_summary"
+        android:selectable="false" />
+
+</PreferenceScreen>

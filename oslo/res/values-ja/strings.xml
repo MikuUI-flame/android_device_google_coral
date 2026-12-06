@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Motion Sense サービス</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">ON / 端末周囲の動きを検出</string>
+    <string name="settings_entry_summary_off">OFF</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, エアジェスチャー, 曲送り, 消音, レーダー, リーチ</string>
+    <string name="setting_enabled_title">Motion Sense を使用</string>
+    <string name="setting_enabled_summary">画面上部の Soli レーダーセンサーを使い、スマートフォンに触れずに手の動きを検出します。機内モードでは自動的に一時停止します。</string>
+    <string name="category_media_title">メディア操作</string>
+    <string name="setting_skip_songs_title">曲をスキップ</string>
+    <string name="setting_skip_songs_summary">画面の上で手を左右に振って前の曲・次の曲に切り替えます</string>
+    <string name="setting_tap_media_title">音楽の一時停止と再開</string>
+    <string name="setting_tap_media_summary">画面の上空で軽くタップするジェスチャーで再生を一時停止・再開します</string>
+    <string name="setting_reverse_skip_title">スワイプ方向を反転</string>
+    <string name="setting_reverse_skip_summary">既定では右から左に振ると次の曲へ移動します。オンにすると向きを入れ替えます。</string>
+    <string name="setting_allow_screen_off_title">画面消灯中のメディア操作</string>
+    <string name="setting_allow_screen_off_summary">ディスプレイが消えていても曲のスキップや一時停止が可能です</string>
+    <string name="category_calls_alarms_title">通話・アラーム・タイマー</string>
+    <string name="setting_silence_gestures_title">手を振って消音</string>
+    <string name="setting_silence_gestures_summary">画面の上で手を振って着信音の消音、アラームのスヌーズ、タイマーの停止を行います</string>
+    <string name="setting_attenuate_volume_title">手を近づけると音量を下げる</string>
+    <string name="setting_attenuate_volume_summary">スマートフォンに手を伸ばしたときに着信音やアラームの音量を小さくします</string>
+    <string name="category_display_title">画面と在席検知</string>
+    <string name="setting_reach_wake_title">手を伸ばしてスマートフォンを確認</string>
+    <string name="setting_reach_wake_summary">通知の確認や顔認証を行うために手を近づけると画面を点灯します</string>
+    <string name="setting_presence_wake_title">近くにいるときに画面をオン</string>
+    <string name="setting_presence_wake_summary">端末から離れたあと再び近づいたときに画面を点灯します</string>
+    <string name="category_feedback_title">フィードバックと調整</string>
+    <string name="setting_glow_feedback_title">上端エッジの光彩フィードバック</string>
+    <string name="setting_glow_feedback_summary">ジェスチャー検出時に画面上端に軽やかな光のアニメーションを表示します</string>
+    <string name="setting_glow_ambient_title">待機中の微光インジケーター</string>
+    <string name="setting_glow_ambient_summary">メディアや通話でジェスチャーが利用可能なときに画面上端をほのかに光らせます</string>
+    <string name="setting_preview_glow_title">上端の光彩をプレビュー</string>
+    <string name="setting_preview_glow_summary">今すぐ画面上端の光彩アニメーションを再生します</string>
+    <string name="setting_haptic_feedback_title">触覚フィードバック</string>
+    <string name="setting_haptic_feedback_summary">エアジェスチャー認識時に軽く振動します</string>
+    <string name="setting_sensitivity_title">レーダー感度</string>
+    <string name="setting_pause_battery_saver_title">バッテリーセーバー中は一時停止</string>
+    <string name="setting_pause_battery_saver_summary">バッテリーセーバー有効時は Soli レーダージェスチャーを無効にします</string>
+    <string-array name="sensitivity_names">
+        <item>標準（推奨・誤認識を抑える）</item>
+        <item>高め</item>
+        <item>最高（反応重視）</item>
+    </string-array>
+</resources>

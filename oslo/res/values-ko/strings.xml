@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Motion Sense 서비스</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">사용 중 / 기기 주변 움직임 감지</string>
+    <string name="settings_entry_summary_off">사용 안 함</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, 에어 제스처, 곡 넘기기, 무음, 레이더, 손 뻗기</string>
+    <string name="setting_enabled_title">Motion Sense 사용</string>
+    <string name="setting_enabled_summary">화면 상단의 Soli 레이더 센서를 사용해 기기를 만지지 않고도 손동작을 인식합니다. 비행기 탑승자 모드에서는 자동으로 일시중지됩니다.</string>
+    <string name="category_media_title">미디어 제어</string>
+    <string name="setting_skip_songs_title">노래 건너뛰기</string>
+    <string name="setting_skip_songs_summary">화면 위에서 손을 좌우로 흔들어 이전 또는 다음 곡으로 이동합니다</string>
+    <string name="setting_tap_media_title">음악 일시중지 및 다시 재생</string>
+    <string name="setting_tap_media_summary">화면 위 허공을 가볍게 두드려 재생을 일시중지하거나 다시 재생합니다</string>
+    <string name="setting_reverse_skip_title">스와이프 방향 반전</string>
+    <string name="setting_reverse_skip_summary">기본값은 오른쪽에서 왼쪽으로 쓸어 다음 곡으로 이동합니다. 켜면 좌우 방향을 바꿉니다.</string>
+    <string name="setting_allow_screen_off_title">화면이 꺼진 상태에서 미디어 제어</string>
+    <string name="setting_allow_screen_off_summary">디스플레이가 꺼져 있어도 곡을 건너뛰거나 일시중지합니다</string>
+    <string name="category_calls_alarms_title">전화, 알람 및 타이머</string>
+    <string name="setting_silence_gestures_title">손을 흔들어 무음 설정</string>
+    <string name="setting_silence_gestures_summary">화면 위로 손을 저어 수신 전화를 무음으로 전환하거나 알람 다시 알림 또는 타이머 해제를 실행합니다</string>
+    <string name="setting_attenuate_volume_title">손을 뻗으면 소리 줄이기</string>
+    <string name="setting_attenuate_volume_summary">휴대전화로 손을 뻗을 때 벨소리나 알람 음량을 줄입니다</string>
+    <string name="category_display_title">화면 및 접근 감지</string>
+    <string name="setting_reach_wake_title">손을 뻗어 휴대전화 확인</string>
+    <string name="setting_reach_wake_summary">알림을 확인하거나 얼굴 인식을 실행하기 위해 손을 가까이 대면 화면을 켭니다</string>
+    <string name="setting_presence_wake_title">근처에 있을 때 화면 켜기</string>
+    <string name="setting_presence_wake_summary">기기에서 멀어졌다가 다시 다가오면 화면을 한 번 켭니다</string>
+    <string name="category_feedback_title">피드백 및 민감도</string>
+    <string name="setting_glow_feedback_title">상단 가장자리 빛 효과 피드백</string>
+    <string name="setting_glow_feedback_summary">제스처가 실행될 때 화면 상단 베젤에 가벼운 빛 애니메이션을 표시합니다</string>
+    <string name="setting_glow_ambient_title">대기 상태 표시선</string>
+    <string name="setting_glow_ambient_summary">미디어 또는 통화 제스처가 준비되면 상단 가장자리에 은은한 빛을 표시합니다</string>
+    <string name="setting_preview_glow_title">상단 빛 효과 미리보기</string>
+    <string name="setting_preview_glow_summary">지금 상단 베젤 빛 애니메이션을 실행합니다</string>
+    <string name="setting_haptic_feedback_title">진동 피드백</string>
+    <string name="setting_haptic_feedback_summary">에어 제스처가 인식되면 가볍게 진동합니다</string>
+    <string name="setting_sensitivity_title">레이더 민감도</string>
+    <string name="setting_pause_battery_saver_title">배터리 세이버에서 일시중지</string>
+    <string name="setting_pause_battery_saver_summary">배터리 세이버가 켜져 있는 동안 Soli 레이더 제스처를 비활성화합니다</string>
+    <string-array name="sensitivity_names">
+        <item>표준 (권장, 오작동 최소화)</item>
+        <item>민감</item>
+        <item>높음 (최대 반응)</item>
+    </string-array>
+</resources>

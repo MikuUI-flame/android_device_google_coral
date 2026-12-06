@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Serviço Motion Sense</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">Ativado / Detecta movimentos ao redor do telefone</string>
+    <string name="settings_entry_summary_off">Desativado</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, gestos no ar, pular música, silenciar, radar, alcançar</string>
+    <string name="setting_enabled_title">Usar Motion Sense</string>
+    <string name="setting_enabled_summary">Usa o sensor de radar Soli acima da tela para detectar gestos sem tocar no smartphone. Pausa automaticamente no modo Avião.</string>
+    <string name="category_media_title">Controles de mídia</string>
+    <string name="setting_skip_songs_title">Pular músicas</string>
+    <string name="setting_skip_songs_summary">Passe a mão para a esquerda ou direita sobre a tela para trocar de faixa</string>
+    <string name="setting_tap_media_title">Pausar e retomar música</string>
+    <string name="setting_tap_media_summary">Toque no ar acima da tela para pausar ou continuar a reprodução</string>
+    <string name="setting_reverse_skip_title">Inverter direção do gesto</string>
+    <string name="setting_reverse_skip_summary">Padrão: passe da direita para a esquerda para a próxima faixa. Ative para inverter.</string>
+    <string name="setting_allow_screen_off_title">Controlar mídia com a tela desligada</string>
+    <string name="setting_allow_screen_off_summary">Pule ou pause faixas mesmo quando a tela estiver desligada</string>
+    <string name="category_calls_alarms_title">Chamadas, alarmes e timers</string>
+    <string name="setting_silence_gestures_title">Acenar para silenciar</string>
+    <string name="setting_silence_gestures_summary">Acene sobre a tela para silenciar chamadas, adiar alarmes ou dispensar timers</string>
+    <string name="setting_attenuate_volume_title">Diminuir volume ao alcançar</string>
+    <string name="setting_attenuate_volume_summary">Reduz o volume do toque ou alarme quando você estende a mão para pegar o aparelho</string>
+    <string name="category_display_title">Tela e presença</string>
+    <string name="setting_reach_wake_title">Alcançar para ver o telefone</string>
+    <string name="setting_reach_wake_summary">Ativa a tela quando você aproxima a mão para ver notificações ou usar o desbloqueio facial</string>
+    <string name="setting_presence_wake_title">Ligar tela quando estiver perto</string>
+    <string name="setting_presence_wake_summary">Liga a tela uma vez quando você retorna após se afastar</string>
+    <string name="category_feedback_title">Feedback e ajuste</string>
+    <string name="setting_glow_feedback_title">Brilho na borda superior</string>
+    <string name="setting_glow_feedback_summary">Exibe um brilho animado leve na borda superior ao reconhecer gestos</string>
+    <string name="setting_glow_ambient_title">Indicador de prontidão</string>
+    <string name="setting_glow_ambient_summary">Mostra um brilho sutil no topo quando os gestos estiverem prontos para mídia ou chamadas</string>
+    <string name="setting_preview_glow_title">Pré-visualizar brilho superior</string>
+    <string name="setting_preview_glow_summary">Reproduzir a animação de brilho na borda superior agora</string>
+    <string name="setting_haptic_feedback_title">Resposta tátil</string>
+    <string name="setting_haptic_feedback_summary">Vibrar suavemente ao reconhecer um gesto no ar</string>
+    <string name="setting_sensitivity_title">Sensibilidade do radar</string>
+    <string name="setting_pause_battery_saver_title">Pausar na Economia de bateria</string>
+    <string name="setting_pause_battery_saver_summary">Desativa gestos do radar Soli enquanto a Economia de bateria estiver ativa</string>
+    <string-array name="sensitivity_names">
+        <item>Padrão (recomendada)</item>
+        <item>Sensível</item>
+        <item>Alta (máxima sensibilidade)</item>
+    </string-array>
+</resources>

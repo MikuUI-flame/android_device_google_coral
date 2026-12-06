@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Motion Sense-Dienst</string>
+    <string name="settings_entry_title">Motion Sense</string>
+    <string name="settings_entry_summary_on">Ein / Erkennt Bewegungen am Gerät</string>
+    <string name="settings_entry_summary_off">Aus</string>
+    <string name="settings_search_keywords">Motion Sense, Soli, Oslo, Luftgesten, Titel überspringen, Stummschalten, Radar, Greifen</string>
+    <string name="setting_enabled_title">Motion Sense verwenden</string>
+    <string name="setting_enabled_summary">Nutzt den Soli-Radarsensor oberhalb des Displays, um Handgesten berührungslos zu erkennen. Pausiert automatisch im Flugmodus.</string>
+    <string name="category_media_title">Mediensteuerung</string>
+    <string name="setting_skip_songs_title">Titel überspringen</string>
+    <string name="setting_skip_songs_summary">Wische mit der Hand links oder rechts über dem Display, um Titel zu wechseln</string>
+    <string name="setting_tap_media_title">Musik pausieren &amp; fortsetzen</string>
+    <string name="setting_tap_media_summary">Tippe in der Luft über dem Display, um die Wiedergabe anzuhalten oder fortzusetzen</string>
+    <string name="setting_reverse_skip_title">Wischrichtung umkehren</string>
+    <string name="setting_reverse_skip_summary">Standard: Von rechts nach links für nächsten Titel wischen. Zum Tauschen aktivieren.</string>
+    <string name="setting_allow_screen_off_title">Medien bei ausgeschaltetem Display steuern</string>
+    <string name="setting_allow_screen_off_summary">Titel auch bei ausgeschaltetem Bildschirm überspringen oder pausieren</string>
+    <string name="category_calls_alarms_title">Anrufe, Wecker &amp; Timer</string>
+    <string name="setting_silence_gestures_title">Mit Handbewegung stummschalten</string>
+    <string name="setting_silence_gestures_summary">Winke über dem Display, um Anrufe stummzuschalten, Wecker zu schlummern oder Timer zu stoppen</string>
+    <string name="setting_attenuate_volume_title">Lautstärke beim Hinlangen senken</string>
+    <string name="setting_attenuate_volume_summary">Klingelton oder Wecker leiser stellen, wenn du nach dem Smartphone greifst</string>
+    <string name="category_display_title">Display &amp; Anwesenheit</string>
+    <string name="setting_reach_wake_title">Durch Hinlangen aktivieren</string>
+    <string name="setting_reach_wake_summary">Display einschalten, wenn du nach dem Smartphone greifst, um Benachrichtigungen oder Gesichtserkennung auszulösen</string>
+    <string name="setting_presence_wake_title">Display bei Nähe einschalten</string>
+    <string name="setting_presence_wake_summary">Display einmal einschalten, wenn du nach dem Entfernen zurückkehrst</string>
+    <string name="category_feedback_title">Feedback &amp; Feinabstimmung</string>
+    <string name="setting_glow_feedback_title">Leuchteffekt am oberen Rand</string>
+    <string name="setting_glow_feedback_summary">Dezenten animierten Lichtschimmer am oberen Bildschirmrand bei Gesten anzeigen</string>
+    <string name="setting_glow_ambient_title">Bereitschaftslinie am Rand</string>
+    <string name="setting_glow_ambient_summary">Sanftes Leuchten am oberen Rand anzeigen, wenn Gesten für Medien oder Anrufe bereit sind</string>
+    <string name="setting_preview_glow_title">Leuchteffekt testen</string>
+    <string name="setting_preview_glow_summary">Leuchtanimation am oberen Rand jetzt abspielen</string>
+    <string name="setting_haptic_feedback_title">Vibrationsfeedback</string>
+    <string name="setting_haptic_feedback_summary">Dezent vibrieren, wenn eine Luftgeste erkannt wurde</string>
+    <string name="setting_sensitivity_title">Radarempfindlichkeit</string>
+    <string name="setting_pause_battery_saver_title">Im Energiesparmodus pausieren</string>
+    <string name="setting_pause_battery_saver_summary">Soli-Radargesten deaktivieren, während der Energiesparmodus aktiv ist</string>
+    <string-array name="sensitivity_names">
+        <item>Standard (empfohlen)</item>
+        <item>Empfindlich</item>
+        <item>Hoch (maximale Reaktion)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,87 @@
+syntax = "proto3";
+
+package io.miku.oslo.proto;
+
+option java_outer_classname = "OsloMessages";
+option java_package = "io.miku.oslo.proto";
+
+message FlickEnable {
+    float radius = 1;
+    int32 sensitivity = 2;
+    int32 granularity = 3;
+}
+
+message FlickOutput {
+    bool detected = 1;
+    float likelihood = 2;
+    float distance = 3;
+    int32 direction = 4;
+}
+
+message PresenceEnable {
+    float radius = 1;
+    float debounce = 2;
+    int32 sensitivity = 3;
+    int32 granularity = 4;
+}
+
+message PresenceOutput {
+    bool detected = 1;
+    float likelihood = 2;
+    float distance = 3;
+    float axial_velocity = 4;
+    float angle = 5;
+}
+
+message ReachEnable {
+    float radius = 1;
+    int32 sensitivity = 2;
+    int32 granularity = 3;
+}
+
+message ReachOutput {
+    bool detected = 1;
+    float likelihood = 2;
+    float distance = 3;
+    float axial_velocity = 4;
+    repeated float angle = 5;
+}
+
+message SwipeEnable {
+    float radius = 1;
+    int32 sensitivity = 2;
+    int32 granularity = 3;
+}
+
+message SwipeOutput {
+    bool detected = 1;
+    float likelihood = 2;
+    float distance = 3;
+    float axial_velocity = 4;
+    int32 direction = 5;
+}
+
+message TapEnable {
+    float radius = 1;
+    int32 sensitivity = 2;
+    int32 granularity = 3;
+}
+
+message TapOutput {
+    bool detected = 1;
+    float likelihood = 2;
+    float distance = 3;
+}
+
+message GatingConfig {
+    int32 mode = 1;
+}
+
+message StatusOutput {
+    int32 gating_reason = 1;
+}
+
+message SetParam {
+    int32 param = 1;
+    int32 value = 2;
+}
