@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Miku UI
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="transient_taskbar_icon_size">44dp</dimen>
+    <dimen name="transient_taskbar_padding">10dp</dimen>
+    <dimen name="transient_taskbar_bottom_margin">16dp</dimen>
+    <dimen name="taskbar_icon_spacing">4dp</dimen>
+</resources>
