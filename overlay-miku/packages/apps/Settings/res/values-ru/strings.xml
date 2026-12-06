@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Face Unlock guidance and settings -->
+    <string name="security_settings_face_enroll_education_message">На следующем экране поверните голову по кругу, чтобы сохранить все ракурсы лица.</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">На следующем экране держите телефон на уровне глаз.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">При использовании разблокировки по лицу может потребоваться держать лицо ровнее перед экраном.</string>
+    <string name="security_settings_face_enroll_introduction_info_title">Обратите внимание</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">Обычные или слегка тонированные солнцезащитные очки не мешают работе функции.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">Взгляд на телефон может разблокировать его, даже если вы не собирались этого делать. Устройство также может разблокировать человек, очень похожий на вас (например, однояйцевый близнец), или если кто-то поднесёт телефон к вашему лицу.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">Фейсконтроль может быть менее надёжным, чем сложный графический ключ, PIN-код или пароль</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">В настройках можно включить обязательное условие открытых глаз для разблокировки</string>
+    <string name="security_settings_face_enroll_introduction_how_title">Принцип работы</string>
+    <string name="security_settings_face_enroll_introduction_how_message">Фейсконтроль создаёт уникальную модель вашего лица для подтверждения личности. Модель надёжно хранится на телефоне и никогда не покидает устройство.</string>
+    <string name="security_settings_face_enroll_introduction_control_title">Всё под вашим контролем</string>
+    <string name="security_settings_face_enroll_introduction_control_message">Вы можете в любой момент удалить модель лица или отключить фейсконтроль в настройках.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_diversity">Требовать все ракурсы лица</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">Требовать открытых глаз</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">Если ребёнок обычно носит очки, их можно не снимать во время настройки.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">Взгляд на телефон может разблокировать его, даже если ребёнок не собирался этого делать. Устройство также может разблокировать человек, очень похожий на ребёнка (например, однояйцевый близнец), или если кто-то поднесёт телефон к его лицу.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">Фейсконтроль может быть менее надёжным, чем сложный графический ключ, PIN-код или пароль</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">В настройках можно требовать открытых глаз для разблокировки телефона</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">Фейсконтроль создаёт уникальную модель лица ребёнка для подтверждения личности. Модель безопасно хранится в памяти телефона и не передаётся наружу.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">Всё под вашим контролем</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">Ребёнок может в любой момент удалить модель лица или отключить фейсконтроль в настройках.</string>
+    <string name="security_settings_face_description">Используйте лицо для разблокировки телефона, подтверждения покупок и входа в приложения.</string>
+    <string name="security_settings_face_settings_gaze">Требовать открытых глаз</string>
+    <string name="security_settings_face_settings_gaze_details">Для разблокировки глаза должны быть открыты и направлены на экран</string>
+    <string name="security_settings_face_footer_description_class3">Используйте лицо для разблокировки телефона или подтверждения личности при входе в приложения и оплате покупок.</string>
+    <string name="security_settings_face_footer_learn_more_description">Подробнее о фейсконтроле и защите конфиденциальности данных вашего лица на устройстве.</string>
+
+</resources>

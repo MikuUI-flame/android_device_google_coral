@@ -21,5 +21,7 @@
     <!-- Whether to show Smooth Display feature in Settings Options -->
     <bool name="config_show_smooth_display">true</bool>
 
-</resources>
+    <!-- Use Lottie animation for Face Unlock education screen -->
+    <bool name="config_face_education_use_lottie">true</bool>
 
+</resources>

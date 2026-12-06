@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Face Unlock guidance and settings -->
+    <string name="security_settings_face_enroll_education_message">在下一个屏幕上，请缓慢转动头部以从各个角度采集面部信息。</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">在下一个屏幕上，请将手机举至与视线齐平的位置。</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">使用人脸解锁时，您的面部可能需要更正对手机。</string>
+    <string name="security_settings_face_enroll_introduction_info_title">注意事项</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">可以佩戴普通眼镜或浅色太阳镜。</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">即使您无意解锁，注视手机也可能会将其解锁。与您长相极为相似的人（如同卵双胞胎），或他人将手机举到您面前时，也可能会解锁手机。</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">人脸解锁的安全性可能低于高强度的图案、PIN 码或密码</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">您可以在“设置”中开启“必须睁开眼睛”才能解锁手机</string>
+    <string name="security_settings_face_enroll_introduction_how_title">工作原理</string>
+    <string name="security_settings_face_enroll_introduction_how_message">人脸解锁功能会为您的面部创建专属模型以验证您的身份。您的面部模型会安全地存储在手机本地，绝不会离开您的设备。</string>
+    <string name="security_settings_face_enroll_introduction_control_title">一切由您掌控</string>
+    <string name="security_settings_face_enroll_introduction_control_message">您可以随时在“设置”中删除您的面部模型或关闭人脸解锁功能。</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_diversity">需要采集面部各个角度</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">需要睁开眼睛</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">如果孩子平时佩戴眼镜，设置时可以保持佩戴。</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">即使孩子无意解锁，注视手机也可能会将其解锁。与孩子长相极为相似的人（如同卵双胞胎），或他人将手机举到孩子面前时，也可能会解锁手机。</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">人脸解锁的安全性可能低于高强度的图案、PIN 码或密码</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">可以在“设置”中开启“必须睁开眼睛”才能解锁手机</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">人脸解锁功能会为孩子的面部创建专属模型以验证身份。面部模型会安全地存储在手机本地，绝不会离开设备。</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">一切由您掌控</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">您可以随时在“设置”中删除面部模型或关闭人脸解锁功能。</string>
+    <string name="security_settings_face_description">使用您的面部信息解锁手机、授权购买或登录应用。</string>
+    <string name="security_settings_face_settings_gaze">必须睁开眼睛</string>
+    <string name="security_settings_face_settings_gaze_details">只有当您睁开眼睛并注视屏幕时，才能解锁手机</string>
+    <string name="security_settings_face_footer_description_class3">使用您的面部信息解锁手机或验证身份，例如登录应用或批准付款。</string>
+    <string name="security_settings_face_footer_learn_more_description">详细了解人脸解锁功能以及设备如何在本地保护您的面部数据隐私。</string>
+
+</resources>

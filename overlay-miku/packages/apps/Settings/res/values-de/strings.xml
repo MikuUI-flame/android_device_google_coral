@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Face Unlock guidance and settings -->
+    <string name="security_settings_face_enroll_education_message">Drehe auf dem nächsten Bildschirm deinen Kopf, um alle Winkel deines Gesichts zu erfassen.</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">Halte das Smartphone auf dem nächsten Bildschirm auf Augenhöhe.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">Bei Verwendung von „Face Unlock“ musst du dein Gesicht möglicherweise gerader vor das Smartphone halten.</string>
+    <string name="security_settings_face_enroll_introduction_info_title">Hinweis</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">Brillen oder leicht getönte Sonnenbrillen sind in Ordnung.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">Wenn du auf das Smartphone blickst, kann es auch unbeabsichtigt entsperrt werden. Das Smartphone kann auch von jemandem entsperrt werden, der dir sehr ähnlich sieht (z. B. einem eineiigen Zwilling), oder wenn es dir vor das Gesicht gehalten wird.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">Die Entsperrung per Gesichtserkennung ist möglicherweise weniger sicher als ein starkes Muster, eine PIN oder ein Passwort</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">Du kannst in den Einstellungen festlegen, dass deine Augen zum Entsperren geöffnet sein müssen</string>
+    <string name="security_settings_face_enroll_introduction_how_title">Funktionsweise</string>
+    <string name="security_settings_face_enroll_introduction_how_message">Für die Gesichtserkennung wird ein eindeutiges Modell deines Gesichts erstellt. Dieses Modell wird sicher auf deinem Smartphone gespeichert und verlässt dein Gerät nicht.</string>
+    <string name="security_settings_face_enroll_introduction_control_title">Du hast die Kontrolle</string>
+    <string name="security_settings_face_enroll_introduction_control_message">Du kannst dein Gesichtsmodell jederzeit in den Einstellungen löschen oder die Gesichtserkennung deaktivieren.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_diversity">Alle Winkel des Gesichts erfassen</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">Geöffnete Augen erforderlich</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">Wenn dein Kind normalerweise eine Brille trägt, kann es diese bei der Einrichtung aufbehalten.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">Ein Blick auf das Smartphone kann es auch unbeabsichtigt entsperren. Es kann auch von jemandem entsperrt werden, der deinem Kind sehr ähnlich sieht (z. B. einem eineiigen Zwilling), oder wenn es dem Kind vor das Gesicht gehalten wird.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">Die Entsperrung per Gesichtserkennung ist möglicherweise weniger sicher als ein starkes Muster, eine PIN oder ein Passwort</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">In den Einstellungen lässt sich festlegen, dass die Augen zum Entsperren geöffnet sein müssen</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">Die Gesichtserkennung erstellt ein eindeutiges Modell des Gesichts deines Kindes zur Bestätigung der Identität. Das Modell wird sicher auf diesem Smartphone gespeichert und verlässt das Gerät nicht.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">Du hast die Kontrolle</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">Dein Kind kann das Gesichtsmodell jederzeit in den Einstellungen löschen oder die Gesichtserkennung deaktivieren.</string>
+    <string name="security_settings_face_description">Verwende dein Gesicht, um das Smartphone zu entsperren, Käufe zu autorisieren oder dich in Apps anzumelden.</string>
+    <string name="security_settings_face_settings_gaze">Geöffnete Augen erforderlich</string>
+    <string name="security_settings_face_settings_gaze_details">Zum Entsperren müssen deine Augen geöffnet und auf den Bildschirm gerichtet sein</string>
+    <string name="security_settings_face_footer_description_class3">Entsperre dein Smartphone mit deinem Gesicht oder bestätige deine Identität, etwa beim Anmelden in Apps oder bei Käufen.</string>
+    <string name="security_settings_face_footer_learn_more_description">Weitere Informationen zur Gesichtserkennung und zum Datenschutz deiner Gesichtsdaten auf dem Gerät.</string>
+
+</resources>

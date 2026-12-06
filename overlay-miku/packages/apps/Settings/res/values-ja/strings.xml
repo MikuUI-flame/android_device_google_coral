@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Face Unlock guidance and settings -->
+    <string name="security_settings_face_enroll_education_message">次の画面で、頭をゆっくり回して顔のあらゆる角度を登録してください。</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">次の画面で、スマートフォンを目の高さに持ってください。</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">顔認証を使用する際は、顔をスマートフォンの正面によりまっすぐ向ける必要が生じる場合があります。</string>
+    <string name="security_settings_face_enroll_introduction_info_title">ご注意</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">通常の眼鏡や薄い色のサングラスは着用したままでも問題ありません。</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">ロックを解除するつもりがなくても、スマートフォンを見るだけで解除されることがあります。一卵性双生児などよく似た人によって解除されたり、他の人があなたの顔の前にスマートフォンをかざした場合にも解除されたりすることがあります。</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">顔認証は、複雑なパターン、PIN、パスワードよりも安全性が低い場合があります</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">設定でロック解除時に目を開けていることを必須にできます</string>
+    <string name="security_settings_face_enroll_introduction_how_title">仕組み</string>
+    <string name="security_settings_face_enroll_introduction_how_message">顔認証では、本人確認のために顔固有のモデルを作成します。顔モデルはスマートフォン内に安全に保存され、外部に送信されることはありません。</string>
+    <string name="security_settings_face_enroll_introduction_control_title">管理方法</string>
+    <string name="security_settings_face_enroll_introduction_control_message">顔モデルの削除や顔認証の無効化は、いつでも設定から行えます。</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_diversity">顔の全角度の登録を必須にする</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">目を開いていることを必須にする</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">お子様が普段眼鏡をかけている場合は、設定中も着用したままで構いません。</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">ロックを解除するつもりがなくても、スマートフォンを見るだけで解除されることがあります。一卵性双生児などよく似た人によって解除されたり、他の人がお子様の顔の前にスマートフォンをかざした場合にも解除されたりすることがあります。</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">顔認証は、複雑なパターン、PIN、パスワードよりも安全性が低い場合があります</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">設定でロック解除時に目を開けていることを必須にできます</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">顔認証では、お子様の本人確認のために顔固有のモデルを作成します。顔モデルはこのスマートフォン内に安全に保存され、外部に送信されることはありません。</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">管理方法</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">お子様は設定からいつでも顔モデルを削除したり、顔認証を無効にしたりできます。</string>
+    <string name="security_settings_face_description">顔認証を使用して、スマートフォンのロック解除、購入の承認、アプリへのログインを行えます。</string>
+    <string name="security_settings_face_settings_gaze">目を開けていることを必須にする</string>
+    <string name="security_settings_face_settings_gaze_details">スマートフォンのロックを解除するには、目を開けて画面を見つめる必要があります</string>
+    <string name="security_settings_face_footer_description_class3">顔認証を使用して、スマートフォンのロック解除や、アプリへのログイン・購入の承認時の本人確認を行えます。</string>
+    <string name="security_settings_face_footer_learn_more_description">顔認証の仕組みと、スマートフォン上での顔データのプライバシー保護について詳しく確認できます。</string>
+
+</resources>

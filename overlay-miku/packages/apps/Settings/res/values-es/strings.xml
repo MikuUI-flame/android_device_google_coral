@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Face Unlock guidance and settings -->
+    <string name="security_settings_face_enroll_education_message">En la siguiente pantalla, gira la cabeza para capturar todos los ángulos de tu rostro.</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">En la siguiente pantalla, sostén el teléfono a la altura de los ojos.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">Al usar el desbloqueo facial, es posible que debas orientar tu rostro de forma más frontal hacia el teléfono.</string>
+    <string name="security_settings_face_enroll_introduction_info_title">Ten en cuenta</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">Se permiten gafas graduadas o gafas de sol ligeramente tintadas.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">Mirar el teléfono puede desbloquearlo incluso cuando no tengas intención de hacerlo. También puede desbloquearlo alguien que se parezca mucho a ti, como un gemelo idéntico, o si alguien lo sostiene frente a tu rostro.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">El desbloqueo facial puede ser menos seguro que un patrón complejo, un PIN o una contraseña</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">Puedes exigir tener los ojos abiertos para desbloquear el teléfono en Ajustes</string>
+    <string name="security_settings_face_enroll_introduction_how_title">Cómo funciona</string>
+    <string name="security_settings_face_enroll_introduction_how_message">El desbloqueo facial crea un modelo único de tu rostro para verificar tu identidad. El modelo facial se guarda de forma segura en tu teléfono y nunca sale del dispositivo.</string>
+    <string name="security_settings_face_enroll_introduction_control_title">Tú tienes el control</string>
+    <string name="security_settings_face_enroll_introduction_control_message">Puedes eliminar tu modelo facial o desactivar el desbloqueo facial en cualquier momento en Ajustes.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_diversity">Requerir todos los ángulos del rostro</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">Requerir ojos abiertos</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">Si tu hijo suele llevar gafas, puede mantenerlas puestas durante la configuración.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">Mirar el teléfono puede desbloquearlo incluso cuando no tenga intención de hacerlo. También puede desbloquearlo alguien que se parezca mucho a tu hijo, como un gemelo idéntico, o si alguien lo sostiene frente a su rostro.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">El desbloqueo facial puede ser menos seguro que un patrón complejo, un PIN o una contraseña</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">Se puede exigir tener los ojos abiertos para desbloquear el teléfono en Ajustes</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">El desbloqueo facial crea un modelo único del rostro del menor para verificar su identidad. Este modelo se guarda de forma segura en el teléfono y nunca sale del dispositivo.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">Tú tienes el control</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">El menor puede eliminar su modelo facial o desactivar el desbloqueo facial en cualquier momento desde Ajustes.</string>
+    <string name="security_settings_face_description">Usa tu rostro para desbloquear el teléfono, autorizar compras o iniciar sesión en aplicaciones.</string>
+    <string name="security_settings_face_settings_gaze">Requerir ojos abiertos</string>
+    <string name="security_settings_face_settings_gaze_details">Para desbloquear el teléfono debes tener los ojos abiertos y mirar hacia la pantalla</string>
+    <string name="security_settings_face_footer_description_class3">Usa tu rostro para desbloquear el teléfono o verificar que eres tú al iniciar sesión en apps o aprobar una compra.</string>
+    <string name="security_settings_face_footer_learn_more_description">Más información sobre el desbloqueo facial y cómo se protege la privacidad de tus datos faciales en el dispositivo.</string>
+
+</resources>

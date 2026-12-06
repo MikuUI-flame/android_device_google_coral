@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Face Unlock guidance and settings -->
+    <string name="security_settings_face_enroll_education_message">Nella schermata successiva, ruota la testa per acquisire tutte le angolazioni del tuo volto.</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">Nella schermata successiva, tieni il telefono all’altezza degli occhi.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">Quando usi lo sblocco con il volto, potrebbe essere necessario orientare la testa più direttamente davanti al telefono.</string>
+    <string name="security_settings_face_enroll_introduction_info_title">Da ricordare</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">Occhiali da vista o da sole leggermente colorati vanno bene.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">Guardare il telefono può sbloccarlo anche involontariamente. Il telefono può anche essere sbloccato da qualcuno che ti somiglia molto, come un gemello identico, o se qualcuno te lo avvicina al viso.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">Lo sblocco con il volto potrebbe essere meno sicuro di una sequenza complessa, un PIN o una password</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">Puoi richiedere che gli occhi siano aperti per sbloccare il telefono nelle Impostazioni</string>
+    <string name="security_settings_face_enroll_introduction_how_title">Come funziona</string>
+    <string name="security_settings_face_enroll_introduction_how_message">Lo sblocco con il volto crea un modello univoco del tuo viso per verificare la tua identità. Il modello viene salvato in modo sicuro sul telefono e non lascia mai il dispositivo.</string>
+    <string name="security_settings_face_enroll_introduction_control_title">Hai il controllo completo</string>
+    <string name="security_settings_face_enroll_introduction_control_message">Puoi eliminare il modello del volto o disattivare lo sblocco con il volto in qualsiasi momento nelle Impostazioni.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_diversity">Richiedi tutte le angolazioni del volto</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">Richiedi occhi aperti</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">Se tuo figlio porta normalmente gli occhiali, può tenerli durante la configurazione.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">Guardare il telefono può sbloccarlo anche involontariamente. Può anche essere sbloccato da qualcuno che somiglia molto a tuo figlio, come un gemello identico, o se qualcuno glielo avvicina al viso.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">Lo sblocco con il volto potrebbe essere meno sicuro di una sequenza complessa, un PIN o una password</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">È possibile richiedere gli occhi aperti per sbloccare il telefono nelle Impostazioni</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">Lo sblocco con il volto crea un modello univoco del viso di tuo figlio per verificarne l’identità. Il modello è archiviato al sicuro su questo telefono e non lascia mai il dispositivo.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">Hai il controllo completo</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">Tuo figlio può eliminare il proprio modello o disattivare lo sblocco con il volto in qualsiasi momento nelle Impostazioni.</string>
+    <string name="security_settings_face_description">Usa il volto per sbloccare il telefono, autorizzare acquisti o accedere alle app.</string>
+    <string name="security_settings_face_settings_gaze">Richiedi occhi aperti</string>
+    <string name="security_settings_face_settings_gaze_details">Per sbloccare il telefono, gli occhi devono essere aperti e rivolti verso lo schermo</string>
+    <string name="security_settings_face_footer_description_class3">Usa il volto per sbloccare il telefono o verificare la tua identità quando accedi alle app o approvi un acquisto.</string>
+    <string name="security_settings_face_footer_learn_more_description">Scopri di più sullo sblocco con il volto e su come i dati facciali vengono protetti localmente.</string>
+
+</resources>

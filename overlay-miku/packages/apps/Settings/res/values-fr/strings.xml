@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Face Unlock guidance and settings -->
+    <string name="security_settings_face_enroll_education_message">Sur l’écran suivant, tournez la tête pour enregistrer tous les angles de votre visage.</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">Sur l’écran suivant, tenez votre téléphone à hauteur des yeux.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">Lors de l’utilisation du déverrouillage par reconnaissance faciale, votre tête devra peut-être être davantage face au téléphone.</string>
+    <string name="security_settings_face_enroll_introduction_info_title">À retenir</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">Les lunettes de vue et les lunettes de soleil légèrement teintées sont acceptées.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">Regarder le téléphone peut le déverrouiller même sans le vouloir. Il peut également être déverrouillé par une personne qui vous ressemble beaucoup, comme un jumeau identique, ou si quelqu’un le place devant votre visage.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">La reconnaissance faciale peut être moins sécurisée qu’un schéma complexe, un code PIN ou un mot de passe</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">Vous pouvez exiger que vos yeux soient ouverts pour déverrouiller l’appareil dans les Paramètres</string>
+    <string name="security_settings_face_enroll_introduction_how_title">Fonctionnement</string>
+    <string name="security_settings_face_enroll_introduction_how_message">La reconnaissance faciale crée un modèle unique de votre visage pour confirmer votre identité. Ce modèle est stocké en toute sécurité sur votre téléphone et ne quitte jamais l’appareil.</string>
+    <string name="security_settings_face_enroll_introduction_control_title">Vous gardez le contrôle</string>
+    <string name="security_settings_face_enroll_introduction_control_message">Vous pouvez supprimer votre modèle facial ou désactiver la reconnaissance faciale à tout moment dans les Paramètres.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_diversity">Exiger tous les angles du visage</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">Exiger les yeux ouverts</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">Si votre enfant porte habituellement des lunettes, il peut les garder pendant la configuration.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">Regarder le téléphone peut le déverrouiller même sans le vouloir. Il peut également être déverrouillé par une personne qui ressemble beaucoup à votre enfant, comme un jumeau identique, ou si quelqu’un le place devant son visage.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">La reconnaissance faciale peut être moins sécurisée qu’un schéma complexe, un code PIN ou un mot de passe</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">Vous pouvez exiger que les yeux soient ouverts pour déverrouiller le téléphone dans les Paramètres</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">La reconnaissance faciale crée un modèle unique du visage de votre enfant pour vérifier son identité. Ce modèle reste stocké en toute sécurité sur ce téléphone.</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">Vous gardez le contrôle</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">Votre enfant peut supprimer son modèle facial ou désactiver la reconnaissance faciale à tout moment dans les Paramètres.</string>
+    <string name="security_settings_face_description">Utilisez votre visage pour déverrouiller le téléphone, autoriser des achats ou vous connecter à des applications.</string>
+    <string name="security_settings_face_settings_gaze">Exiger les yeux ouverts</string>
+    <string name="security_settings_face_settings_gaze_details">Vos yeux doivent être ouverts et dirigés vers l’écran pour déverrouiller le téléphone</string>
+    <string name="security_settings_face_footer_description_class3">Utilisez votre visage pour déverrouiller le téléphone ou confirmer votre identité lors de la connexion aux applications ou de la validation d’achats.</string>
+    <string name="security_settings_face_footer_learn_more_description">En savoir plus sur la reconnaissance faciale et la confidentialité de vos données sur votre téléphone.</string>
+
+</resources>
